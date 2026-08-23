@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daniel Ikechukwu | A mathematical framework for contrarianism</title>
+    <meta name="description" content="Daniel Ikechukwu | A mathematical framework for contrarianism">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://danielikechukwu.com/posts/mathematical-framework-for-contrarianism.html">
+    
+    <!--This post includes some latex.-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.11.1/dist/katex.min.css" integrity="sha384-zB1R0rpPzHqg7Kpt0Aljp8JPLqbXI3bhnPWROx27a9N0Ll6ZP/+DiW/UqRcLbRjq" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.11.1/dist/katex.min.js" integrity="sha384-y23I5Q6l+B6vatafAwxRu/0oK/79VlbSz7Q9aiSZUvyWYIYsd+qj+o24G5ZU2zJz" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.11.1/dist/contrib/auto-render.min.js" integrity="sha384-kWPLUVMOks5AQFrykwIup5lo0m3iMkkHrD0uJ4H5cjeGihAutqP0yW0J6dpFiVkI" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
+    <style>
+        body {
+            max-width: 650px;
+            margin: 80px auto;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: black;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h1, h2 {
+            font-weight: 500;
+        }
+
+        h2 {
+            margin-top: 2em;
+            font-size: 1.1rem;
+        }
+
+        ul {
+            padding-left: 1.2em;
+        }
+
+        li {
+            margin-bottom: 0.3em;
+        }
+
+        a {
+            color: black;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        p.date {
+            color: #666;
+            margin-top: -0.8em;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="../index.html">Home</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../reading-list.html">Reading</a>
+        <a href="../about.html">About</a>
+        <a href="../posts.html">Posts</a>
+</nav>
+
+<h1>A mathematical framework for contrarianism</h1>
+
+<p class="date"><time datetime="2026-08-23">23 August 2026</time></p>
+
+<p><strong>When Should I beg to differ?</strong></p>
+
+<p>When I reflect on my life, I realise there are several instances where being “contrarian” actually resulted in very desirable outcomes. These decisions often matter disproportionately during pivotal moments (Whether to drop out, what to study at university, what career paths to go down).</p>
+
+<p>This morning, pondering on this question reminded me of Cellular automata (specifically Conway’s Game of Life) , Complexity and Simulating swarming and herding behaviour amongst social creatures (Reynolds Flocking algorithm).</p>
+
+<p>One thing that this class of algorithms share in common is the notion of emergent complexity.</p>
+
+<p>This is the idea / philosophy that very complex systems can be represented as the manifestation of simple, local rules.</p>
+
+<p>With GOL for instance, we have complex patterns and stable states that are all derived from 4 simple rules which are applied locally (per grid cell).</p>
+
+<p>Reynold’s model of herd behaviour in birds of flight is also super interesting. He was able to simplify this behaviour as 3 rules; Separation, alignment and cohesion. All which are applied locally (per bird).</p>
+
+<p>Humans are not exempt from the herding phenomenon. This isn’t necessarily a flaw.</p>
+
+<p>We are social creatures and herding can be attributed to some of the most important things that allow us to function optimally; FOMO, the desire to belong, etc. Group consensus / convergence also allows for rapid decision making.</p>
+
+<p>However, this very dynamic / phenomenon is the reason financial bubbles / crashes happen for instance.</p>
+
+<p>One may ask, how does an independent observer determine a real-world estimated “rate of herding”.</p>
+
+<p>First of all, this has to be measured for a single opinion as “Herding” is not a global measure.</p>
+
+<p>One possible definition (and probably the most intuitive) is Shannon Entropy.</p>
+
+<p>Entropy is the measure of instability in a system. Shannon Entropy measures the average uncertainty or surprise in a system. Or in Information theoretic terms; The number of bits required to identify an outcome.</p>
+
+\[H(X) = -\sum_{i=1} p(x_i) \log_2 p(x_i)\]
+
+<p>When Entropy is High, the system is close to pure randomness. Total noise. In our case, high entropy means diverse opinions.</p>
+
+<p>In one look, it may seem counterintuitive. If everyone has different opinions, surely that overcomplicates decision making.</p>
+
+<p>Quite the opposite in my view. Let's consider the opposite case:</p>
+
+<p>Everyone collapses on a certain response (low entropy). This implies the conditional probability of a given response given context is the exact same as without context.</p>
+
+\[p(x_i) = p(x_i | \text{context}) \]
+
+<p>This implies that X is actually statistically independent of C. Which also implies that the response is the default regardless of context which is an obvious fallacy.</p>
+
+<p>This means we must be aware of the distribution of responses we receive for questions we seek advice on. This is non-obvious.</p>
+
+<p>Other axes necessary for deciding to be contrarian is the risk-taking and experience axes.</p>
+
+<p>This is somewhat similar to the idea of stochasticity and entropy however, more closely related to the exploration-exploitation strategy in Reinforcement Learning that facilitates escape from local optima.</p>
+
+
+I imagine three graphs:
+<ul>
+    <li>
+        Relevance of an opinion as a function of risk tolerance
+        <img src="../assets/posts/mathematical-framework-for-contrarianism/Relevance-vs-risk.png" alt="Relevance of an opinion as a function of risk tolerance">
+    </li>
+    <li>
+        Relevance of an option as a function of experience ( in years for simplicity, deliberately ambiguous)
+        <img src="../assets/posts/mathematical-framework-for-contrarianism/Relevance-vs-experience.png" alt="Relevance of an option as a function of experience">
+    </li>
+    <li> The Relevance frontier (risk tolerance vs. experience)</li>
+</ul>
+</body>
+</html>
